@@ -1,0 +1,16 @@
+build/
+out/
+.gradle/
+*.user
+
+# Local runtime
+vault/
+vault-local/
+*.log
+*.psbt
+*.rpsbt
+
+# OS noise
+Thumbs.db
+desktop.ini
+.DS_Store
