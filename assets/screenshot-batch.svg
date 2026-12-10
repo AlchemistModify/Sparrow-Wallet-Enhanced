@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <rect width="960" height="580" rx="12" fill="#0b1119"/>
+  <rect x="0.5" y="0.5" width="959" height="579" rx="12" fill="none" stroke="#222e42"/>
+  <rect width="960" height="42" rx="12" fill="#101825"/>
+  <rect y="30" width="960" height="12" fill="#101825"/>
+  <circle cx="22" cy="21" r="6" fill="#ff5f57"/><circle cx="44" cy="21" r="6" fill="#febc2e"/><circle cx="66" cy="21" r="6" fill="#28c840"/>
+  <text x="96" y="27" fill="#8296b3" font-size="13">Batch PSBT — 14 payouts · 1 signature round</text>
+  <rect x="24" y="66" width="912" height="490" rx="10" fill="#101a28" stroke="#23314a"/>
+  <text x="48" y="102" fill="#eaf3ff" font-size="19" font-weight="700">Batch payout</text>
+  <text x="48" y="124" fill="#7d92b0" font-size="12">14 recipients in one PSBT: one fee, one hardware confirmation, 14 outputs. Import CSV or paste lines.</text>
+  <rect x="48" y="140" width="380" height="30" rx="7" fill="#0c1420" stroke="#1d2a40"/>
+  <text x="62" y="160" fill="#5b6f8c" font-size="11.5">addr,amount — or drop a CSV</text>
+  <rect x="440" y="140" width="120" height="30" rx="7" fill="#164e63"/>
+  <text x="462" y="160" fill="#a5f3fc" font-size="11.5" font-weight="600">Import CSV</text>
+  <rect x="572" y="140" width="120" height="30" rx="7" fill="#16233a" stroke="#27395c"/>
+  <text x="592" y="160" fill="#b7ccea" font-size="11.5">From labels</text>
+  <text x="708" y="160" fill="#6d829f" font-size="11">14 rows · 0 duplicates · 2 unknown</text>
+  <g font-size="11.5">
+    <rect x="48" y="184" width="664" height="34" rx="7" fill="#0c1420" stroke="#1d2a40"/>
+    <text x="62" y="206" fill="#c9dcf5">bc1qm…4kd2</text>
+    <text x="330" y="206" fill="#8ba0bf">0.0042 BTC</text>
+    <text x="470" y="206" fill="#7d92b0">label: rent</text>
+    <rect x="48" y="226" width="664" height="34" rx="7" fill="#0c1420" stroke="#1d2a40"/>
+    <text x="62" y="248" fill="#c9dcf5">bc1qp…8xt7</text>
+    <text x="330" y="248" fill="#8ba0bf">0.0118 BTC</text>
+    <text x="470" y="248" fill="#7d92b0">label: supplier</text>
+    <rect x="48" y="268" width="664" height="34" rx="7" fill="#1b1a0e" stroke="#4a4222"/>
+    <text x="62" y="290" fill="#fde68a">bc1qz…2mn9</text>
+    <text x="330" y="290" fill="#fde68a">0.0009 BTC</text>
+    <text x="470" y="290" fill="#c9a94a">unknown address — verify out of band</text>
+    <rect x="48" y="310" width="664" height="34" rx="7" fill="#0c1420" stroke="#1d2a40"/>
+    <text x="62" y="332" fill="#c9dcf5">bc1qk…p0cv</text>
+    <text x="330" y="332" fill="#8ba0bf">0.0060 BTC</text>
+    <text x="470" y="332" fill="#7d92b0">label: contractor</text>
+    <text x="48" y="368" fill="#6d829f" font-size="11">+ 10 more rows · total 0.0712 BTC · 4 inputs selected</text>
+  </g>
+  <rect x="728" y="184" width="184" height="200" rx="9" fill="#0c1420" stroke="#1d2a40"/>
+  <text x="744" y="208" fill="#5b6f8c" font-size="10" font-weight="700" letter-spacing="1.2">FEE</text>
+  <text x="744" y="234" fill="#eaf3ff" font-size="18" font-weight="700">612 sat/vB</text>
+  <text x="744" y="256" fill="#8ba0bf" font-size="11">~ 1 240 sat total</text>
+  <text x="744" y="282" fill="#5b6f8c" font-size="10" font-weight="700" letter-spacing="1.2">CHANGE</text>
+  <text x="744" y="304" fill="#eaf3ff" font-size="13">bc1q change · 0.0124</text>
+  <text x="744" y="326" fill="#6d829f" font-size="10.5">derived branch 1</text>
+  <text x="744" y="352" fill="#4ade80" font-size="11">1 signature covers all</text>
+  <text x="744" y="372" fill="#6d829f" font-size="10.5">no per-output signing</text>
+  <rect x="48" y="396" width="300" height="140" rx="9" fill="#0c1420" stroke="#1d2a40"/>
+  <text x="64" y="420" fill="#5b6f8c" font-size="10" font-weight="700" letter-spacing="1.2">SIGNING ROUND</text>
+  <text x="64" y="446" fill="#c9dcf5" font-size="11.5">1. PSBT exported (air-gap QR / SD)</text>
+  <text x="64" y="468" fill="#c9dcf5" font-size="11.5">2. Coldcard derives + signs</text>
+  <text x="64" y="490" fill="#c9dcf5" font-size="11.5">3. Returned, finalised, broadcast</text>
+  <text x="64" y="516" fill="#4ade80" font-size="11">14 outputs verified on-device</text>
+  <rect x="360" y="396" width="300" height="140" rx="9" fill="#0c1420" stroke="#1d2a40"/>
+  <text x="376" y="420" fill="#5b6f8c" font-size="10" font-weight="700" letter-spacing="1.2">REJECTED ROWS</text>
+  <text x="376" y="446" fill="#c9dcf5" font-size="11.5">Dust under policy: 0</text>
+  <text x="376" y="468" fill="#c9dcf5" font-size="11.5">Duplicate address: 0</text>
+  <text x="376" y="490" fill="#8ba0bf" font-size="11.5">Mixed script types: allowed</text>
+  <rect x="672" y="396" width="240" height="140" rx="9" fill="#0c1420" stroke="#1d2a40"/>
+  <text x="688" y="420" fill="#5b6f8c" font-size="10" font-weight="700" letter-spacing="1.2">HISTORY</text>
+  <text x="688" y="446" fill="#8ba0bf" font-size="11.5">batch-2026-12-04.rpsbt</text>
+  <text x="688" y="468" fill="#8ba0bf" font-size="11.5">batch-2026-11-19.rpsbt</text>
+  <text x="688" y="490" fill="#6d829f" font-size="10.5">stored as one entry each</text>
+  <rect x="48" y="548" width="0" height="0" fill="none"/>
+  <text x="672" y="548" fill="#6d829f" font-size="11">Fee preference: half-hour target</text>
+</svg>
