@@ -1,0 +1,50 @@
+name: Device signing problem
+description: A hardware wallet is not detected or signing fails
+title: "[Device] "
+labels: ["device", "critical"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Attach the device journal: Settings → Devices → Copy journal. Never paste a seed.
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      placeholder: 2.4.1
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device + firmware
+      placeholder: Coldcard Mk4 / 5.3.2
+    validations:
+      required: true
+  - type: dropdown
+    id: transport
+    attributes:
+      label: Transport
+      options: [USB, SD card, Animated QR, Virtual disk]
+    validations:
+      required: true
+  - type: dropdown
+    id: symptom
+    attributes:
+      label: Symptom
+      options: ["Not detected", "Detected, signing fails", "Fingerprint warning", "Change not shown on device", "Other"]
+    validations:
+      required: true
+  - type: textarea
+    id: journal
+    attributes:
+      label: Device journal
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows build
+    validations:
+      required: true
