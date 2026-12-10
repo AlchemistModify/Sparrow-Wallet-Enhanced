@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="580" viewBox="0 0 960 580" font-family="Segoe UI, Inter, Arial, sans-serif">
+  <rect width="960" height="580" rx="12" fill="#0b1119"/>
+  <rect x="0.5" y="0.5" width="959" height="579" rx="12" fill="none" stroke="#222e42"/>
+  <rect width="960" height="42" rx="12" fill="#101825"/>
+  <rect y="30" width="960" height="12" fill="#101825"/>
+  <circle cx="22" cy="21" r="6" fill="#ff5f57"/><circle cx="44" cy="21" r="6" fill="#febc2e"/><circle cx="66" cy="21" r="6" fill="#28c840"/>
+  <text x="96" y="27" fill="#8296b3" font-size="13">Hardware devices</text>
+  <rect x="24" y="66" width="912" height="490" rx="10" fill="#101a28" stroke="#23314a"/>
+  <text x="48" y="102" fill="#eaf3ff" font-size="19" font-weight="700">Devices</text>
+  <text x="48" y="124" fill="#7d92b0" font-size="12">Detected automatically on HID and USB. Fingerprints are pinned on first use; a changed fingerprint is a hard warning.</text>
+  <g font-size="12">
+    <rect x="48" y="146" width="864" height="86" rx="9" fill="#0c1420" stroke="#1d2a40"/>
+    <rect x="64" y="160" width="40" height="58" rx="8" fill="#16233a"/>
+    <text x="72" y="194" fill="#7dd3fc" font-size="13" font-weight="700">CC</text>
+    <text x="120" y="174" fill="#eaf3ff" font-size="13" font-weight="600">Coldcard Mk4 — USB</text>
+    <text x="120" y="194" fill="#7d92b0" font-size="11">fingerprint 3A9F 2210 · firmware 5.3.2 · pinned 11-04</text>
+    <text x="120" y="214" fill="#4ade80" font-size="11">signing capable · PSBT over SD or virtual disk</text>
+    <rect x="772" y="168" width="120" height="26" rx="6" fill="#164e63"/>
+    <text x="792" y="186" fill="#a5f3fc" font-size="11" font-weight="600">Use for PSBT</text>
+    <rect x="48" y="242" width="864" height="86" rx="9" fill="#0c1420" stroke="#1d2a40"/>
+    <rect x="64" y="256" width="40" height="58" rx="8" fill="#16233a"/>
+    <text x="72" y="290" fill="#7dd3fc" font-size="13" font-weight="700">TZ</text>
+    <text x="120" y="270" fill="#eaf3ff" font-size="13" font-weight="600">Trezor Safe 5 — USB</text>
+    <text x="120" y="290" fill="#7d92b0" font-size="11">fingerprint 8C12 5B77 · firmware 25.9.1 · pinned 11-04</text>
+    <text x="120" y="310" fill="#4ade80" font-size="11">signing capable · passphrase entry on device</text>
+    <rect x="772" y="264" width="120" height="26" rx="6" fill="#16233a" stroke="#27395c"/>
+    <text x="792" y="282" fill="#b7ccea" font-size="11" font-weight="600">Choose</text>
+    <rect x="48" y="338" width="864" height="86" rx="9" fill="#0c1420" stroke="#1d2a40"/>
+    <rect x="64" y="352" width="40" height="58" rx="8" fill="#16233a"/>
+    <text x="72" y="386" fill="#7dd3fc" font-size="13" font-weight="700">SG</text>
+    <text x="120" y="366" fill="#eaf3ff" font-size="13" font-weight="600">SeedSigner — QR only</text>
+    <text x="120" y="386" fill="#7d92b0" font-size="11">air-gapped · animated QR · no USB mass storage</text>
+    <text x="120" y="406" fill="#fde68a" font-size="11">slow for large PSBTs — batch max 6 outputs per round recommended</text>
+    <rect x="772" y="360" width="120" height="26" rx="6" fill="#16233a" stroke="#27395c"/>
+    <text x="792" y="378" fill="#b7ccea" font-size="11" font-weight="600">Choose</text>
+  </g>
+  <rect x="48" y="438" width="424" height="98" rx="9" fill="#0c1420" stroke="#1d2a40"/>
+  <text x="66" y="462" fill="#5b6f8c" font-size="10" font-weight="700" letter-spacing="1.2">SAFETY</text>
+  <text x="66" y="486" fill="#c9dcf5" font-size="11.5">● Pin fingerprints on first use</text>
+  <text x="66" y="506" fill="#c9dcf5" font-size="11.5">● Verify change output on device</text>
+  <text x="66" y="526" fill="#c9dcf5" font-size="11.5">● Warn on firmware change before signing</text>
+  <rect x="488" y="438" width="424" height="98" rx="9" fill="#0c1420" stroke="#1d2a40"/>
+  <text x="506" y="462" fill="#5b6f8c" font-size="10" font-weight="700" letter-spacing="1.2">JOURNAL</text>
+  <g font-family="Consolas, monospace" font-size="10.5" fill="#8ba0bf">
+    <text x="506" y="484">12:02 device attached: CC 3A9F2210 (pinned)</text>
+    <text x="506" y="502">12:03 psbt 14 outputs → device</text>
+    <text x="506" y="520" fill="#4ade80">12:04 signed · change verified on screen</text>
+  </g>
+  <text x="48" y="556" fill="#6d829f" font-size="11">Transport: USB HID, SD card, animated QR</text>
+</svg>
