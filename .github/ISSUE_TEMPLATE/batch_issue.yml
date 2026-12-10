@@ -1,0 +1,44 @@
+name: Batch PSBT issue
+description: Import, validation or finalisation of a batch payout
+title: "[Batch] "
+labels: ["batch-psbt"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: App version
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Stage
+      options: [CSV import, Validation, Input selection, Signing, Finalisation, Broadcast]
+    validations:
+      required: true
+  - type: input
+    id: rows
+    attributes:
+      label: Row count and script types
+      placeholder: "14 rows, mixed p2wpkh/p2tr"
+    validations:
+      required: true
+  - type: textarea
+    id: csv
+    attributes:
+      label: CSV sample (5 rows, no keys)
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: Validation report
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: preset
+    attributes:
+      label: Preset used
+      options: [Privacy first, Fee saver, Consolidate dust, None]
